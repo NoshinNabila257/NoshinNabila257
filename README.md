@@ -35,7 +35,6 @@ I enjoy exploring new technologies, solving problems, and turning ideas into pra
 ### 🤝 Let's Connect!
 I'm always happy to connect with people, exchange ideas, learn new things, and collaborate on interesting projects.
 
-📧 **Email:** [Your Email Address]
 
 ---
 
