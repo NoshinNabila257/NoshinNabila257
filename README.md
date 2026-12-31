@@ -20,12 +20,6 @@ I enjoy exploring new technologies, solving problems, and turning ideas into pra
 - **Database:** MySQL
 - **Tools:** Git, GitHub, VS Code
 
-### 💡 What I'm Working On
-- Developing practical software and web-based projects.
-- Exploring application development.
-- Improving my coding, debugging, and problem-solving skills.
-- Learning how real-world software projects are planned and developed.
-
 ### 🎯 My Goals
 - Gain practical experience in software development.
 - Build useful and meaningful projects.
@@ -34,8 +28,3 @@ I enjoy exploring new technologies, solving problems, and turning ideas into pra
 
 ### 🤝 Let's Connect!
 I'm always happy to connect with people, exchange ideas, learn new things, and collaborate on interesting projects.
-
-
----
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories.*
